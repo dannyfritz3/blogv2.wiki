@@ -6,3 +6,4 @@ Welcome to the blogv2 wiki!
 * http://cwbuecheler.com/web/tutorials/2013/node-express-mongo/
 * https://devcenter.heroku.com/articles/nodejs-mongoose
 * https://scotch.io/tutorials/easy-node-authentication-setup-and-local#toc-application-setup-serverjs
+* https://github.com/tutsplus/passport-mongo
